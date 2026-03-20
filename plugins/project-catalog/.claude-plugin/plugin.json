@@ -1,0 +1,9 @@
+{
+  "name": "project-catalog",
+  "description": "Maintain a searchable catalog of your project folders with AI-powered summaries",
+  "version": "1.0.0",
+  "author": {
+    "name": "dabraham"
+  },
+  "license": "MIT"
+}

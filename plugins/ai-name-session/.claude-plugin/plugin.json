@@ -1,0 +1,9 @@
+{
+  "name": "ai-name-session",
+  "description": "AI-generated descriptive names for Claude Code conversations",
+  "version": "1.0.0",
+  "author": {
+    "name": "dabraham"
+  },
+  "license": "MIT"
+}

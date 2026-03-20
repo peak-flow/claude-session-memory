@@ -1,0 +1,9 @@
+{
+  "name": "session-memory",
+  "description": "Save session context to checkpoint files and consolidate them into a single project knowledge file",
+  "version": "1.0.0",
+  "author": {
+    "name": "dabraham"
+  },
+  "license": "MIT"
+}
